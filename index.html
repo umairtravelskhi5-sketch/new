@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tool Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+    header {
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      text-align: center;
+    }
+    nav {
+      background: #444;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: #fff;
+      padding: 14px 20px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #555;
+    }
+    .container {
+      padding: 20px;
+    }
+    .tool-card {
+      background: #fff;
+      padding: 20px;
+      margin: 15px 0;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .tool-card h2 {
+      margin-top: 0;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 10px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+    button {
+      background: #333;
+      color: #fff;
+      border: none;
+      padding: 10px 15px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+    button:hover {
+      background: #555;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Tool Website</h1>
+    <p>Background Remover | PDF Tools | More</p>
+  </header>
+
+  <nav>
+    <a href="#background">Background Remover</a>
+    <a href="#pdf">PDF Tools</a>
+    <a href="#other">Other Tools</a>
+  </nav>
+
+  <div class="container">
+    <div class="tool-card" id="background">
+      <h2>Background Remover</h2>
+      <p>Upload your image and remove the background instantly.</p>
+      <input type="file" accept="image/*">
+      <button>Remove Background</button>
+    </div>
+
+    <div class="tool-card" id="pdf">
+      <h2>PDF Tools</h2>
+      <p>Merge, split, compress, or convert your PDFs.</p>
+      <button>Upload PDF</button>
+    </div>
+
+    <div class="tool-card" id="other">
+      <h2>Other Tools</h2>
+      <p>Image compressor, file converter, OCR, and more.</p>
+      <button>Try Now</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2026 My Tool Website</p>
+  </footer>
+</body>
+</html>
